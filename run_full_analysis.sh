@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # =================================================================
-#  MASTER SIMULATION CONFIGURATION
+# DEFAULT SIMULATION CONFIGURATION 
 # =================================================================
 # Lyon 237 metres
 #PROJECT="lyon"            # (-p) Name
@@ -157,7 +157,7 @@ if [ "$COUNT" -eq 0 ]; then
     exit 1
 fi
 
-# --- Step C: Shower Analysis (Handles .sec.bz2 AND .sec) ---
+# Shower Analysis (Handles .sec.bz2 AND .sec)
 echo "--- Step C: Shower Analysis ---"
 # Check for any secondary files
 if ls *sec* 1> /dev/null 2>&1; then
@@ -174,7 +174,7 @@ else
     echo "Warning: No *sec files found. Analysis step B might have failed."
 fi
 
-# --- Step D: Final Output ---
+#  Final Output
 echo "--- Step D: Final Check ---"
 if [ -f "salida.shw.bz2" ]; then
     bunzip2 -f salida.shw.bz2
